@@ -1,9 +1,9 @@
 #include <stdio.h>
 int main(void)
 {
-   printf("Item        price\n");
-   printf("Rolex       2000\n");
-   printf("Extra egg   500\n");
-   printf("packing     200\n");
+   printf("Item\tprice\n");
+   printf("Rolex\t2000\n");
+   printf("Extra egg\t500\n");
+   printf("packing\t200\n");
    return 0;
 }
